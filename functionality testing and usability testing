@@ -1,0 +1,45 @@
+# functionality testing and usability testing 
+ # functionality testing
+ defination 
+ ans: testing that verify wether the web appilication work according to its requirement and specifications.It ensures correctness of operations, inputs, outputs, and workflows.
+Subtopics
+- Link Testing – check internal, external, and broken links.
+- Form Testing – validate input fields, buttons, error messages, and submission.
+- Cookie Testing – verify session handling and data storage.
+- Database Testing – ensure queries, updates, and data integrity.
+- Compatibility Testing – confirm functionality across browsers, devices, and OS.
+- Security Testing (basic functional checks) – login, authentication, and access control.
+- Workflow Testing – test end-to-end processes like checkout or registration.
+- Field Attribute Testing – check attributes like readonly, disabled, required, maxlength.
+Key Points
+- Black-box approach.
+- Requirement-driven.
+- Can be manual or automated.
+- Example: Login form → correct credentials allow access, wrong credentials show error.
+
+
+
+#. Usability Testing
+Definition: Testing that evaluates how easy, efficient, and satisfying a web application is for users. It focuses on user experience rather than correctness of operations.
+Subtopics
+- Navigation Testing – clarity and ease of moving through the site.
+- Layout & Design Evaluation – readability, consistency, and visual hierarchy.
+- Content Understanding – ensure text is clear and user-friendly.
+- Accessibility Testing – compliance with WCAG and support for assistive tools.
+- Task Success Rate – measure how easily users complete tasks.
+- Error Prevention & Recovery – test feedback messages and correction options.
+- User Satisfaction Surveys – gather direct feedback from participants.
+- Testing Approaches – moderated vs. remote usability testing.
+Key Points
+- Focuses on user perspective.
+- Measures efficiency, effectiveness, and satisfaction.
+- Example: Can users easily find the “Contact Us” page and submit a query
+
+
+# Quick Revision Notes
+- Functionality Testing → correctness, requirements, workflows.
+- Usability Testing → user experience, navigation, accessibility.
+- Together → ensure a web app is both working properly and pleasant for using it.
+
+
+
